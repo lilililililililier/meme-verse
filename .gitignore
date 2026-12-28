@@ -1,0 +1,21 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+*.tmp
+_screenshots/
+_preview/
+
+# 数据整理中间产物（正式快照以 meme-data.js 为准）
+*.bak.js
+meme-data.raw.json

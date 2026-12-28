@@ -1,0 +1,14 @@
+{
+  "name": "meme-verse",
+  "version": "1.3.0",
+  "private": true,
+  "description": "梗宇宙——524 条可查证网络热梗 + 3D 球形词云的静态百科",
+  "keywords": ["meme", "word-cloud", "canvas", "static-site", "bilibili"],
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
